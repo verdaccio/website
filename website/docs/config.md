@@ -449,7 +449,7 @@ web:
 
 ### Uplinks {#uplinks}
 
-Uplinks add the ability to fetch packages from remote registries when those packages are not available locally. For more information about this section read the [uplinks page](uplinks.md).
+Uplinks add the ability to fetch packages from remote registries when those packages are not available locally. For more information about this section read the [uplinks page](uplinks.md). Verdaccio tells the uplink which client a request is for through the `X-Forwarded-For` header; see [client address sent to uplinks](uplinks.md#client-address).
 
 ```yaml
 uplinks:
@@ -622,12 +622,14 @@ uplinks:
 
 #### http_proxy and https_proxy {#http_proxy-and-https_proxy}
 
-If you have a proxy in your network you can set a `X-Forwarded-For` header using the following properties:
+If you have a proxy in your network, route the requests to uplinks through it with the following properties:
 
 ```yaml
 http_proxy: http://something.local/
 https_proxy: https://something.local/
 ```
+
+Requests that go through a proxy do not carry the `X-Forwarded-For` header Verdaccio otherwise sends to uplinks. See [client address sent to uplinks](uplinks.md#client-address).
 
 #### no_proxy {#no_proxy}
 

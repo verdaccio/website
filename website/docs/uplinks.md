@@ -88,6 +88,69 @@ uplinks:
 
 > Note: `token` has priority over `token_env`
 
+### Client address sent to uplinks {#client-address}
+
+When a client asks for a package that Verdaccio does not have, Verdaccio asks the uplink
+on the client's behalf. The uplink therefore sees the address of your Verdaccio server,
+not the address of the client. To tell the uplink which client the request is for,
+Verdaccio adds an `X-Forwarded-For` header to some of the requests it sends.
+
+Installing a package takes two kinds of request, and they are treated differently:
+
+| Request to the uplink                        | `X-Forwarded-For` sent by Verdaccio                                |
+| -------------------------------------------- | ------------------------------------------------------------------ |
+| Metadata (`GET /lodash`)                     | the chain the client request arrived with, then the client address |
+| Tarball (`GET /lodash/-/lodash-4.17.21.tgz`) | not sent                                                           |
+
+For example, a client at `198.51.100.4` runs `npm install lodash` against Verdaccio:
+
+- With a direct connection, the metadata request reaches the uplink with
+  `X-Forwarded-For: 198.51.100.4`.
+- If the client reaches Verdaccio through a reverse proxy that already added
+  `X-Forwarded-For: 203.0.113.7`, and the proxy connects from `10.0.0.2`, the uplink
+  receives `X-Forwarded-For: 203.0.113.7, 10.0.0.2`.
+- The tarball request carries no `X-Forwarded-For` in either case.
+
+The administrator of the uplink can use the header to see in the logs which client asked
+for which package, or to apply limits per client instead of treating everything as coming
+from Verdaccio.
+
+#### Setting your own value {#client-address-headers}
+
+A value set in the [`headers`](#configuration) property of the uplink replaces the one
+Verdaccio would generate, on metadata and tarball requests alike. The header name can be
+written in any capitalisation.
+
+```yaml
+uplinks:
+  private:
+    url: https://private-registry.domain.com/registry
+    headers:
+      x-forwarded-for: 192.0.2.10
+```
+
+Use this when the uplink should always see one fixed address, for instance to keep the
+addresses of your clients inside your network.
+
+#### With http_proxy or https_proxy {#client-address-proxy}
+
+When the uplink is reached through `http_proxy` or `https_proxy`, Verdaccio does not
+generate the header, because a misconfigured proxy may reject such requests. A value set
+in `headers` is still sent.
+
+#### What to keep in mind {#client-address-notes}
+
+- **The client address leaves your Verdaccio.** Every metadata request to an uplink tells
+  that uplink the address of the client. If that is not acceptable, set a fixed value in
+  `headers` as shown above.
+- **Redirects.** If the uplink answers a metadata request with a redirect to another
+  host, Verdaccio follows it and that host receives the header too. Credentials set in
+  `auth` are not sent to the other host.
+- **The incoming chain is not verified.** The part of the chain that the client sent is
+  forwarded as received, so a client can write anything in it. Only the last address,
+  which Verdaccio adds from the real connection, is reliable. The
+  [`trustProxy`](config.md#trust-proxy) setting does not change what is forwarded to uplinks.
+
 ### You Must know {#you-must-know}
 
 - Uplinks must be registries compatible with the `npm` endpoints. Eg: _verdaccio_, _npmjs registry_, _yarn registry_, _JFrog_, _Nexus_ and more.
