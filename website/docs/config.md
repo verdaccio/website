@@ -473,12 +473,37 @@ packages:
 
 ### Offline Publish {#offline-publish}
 
-By default Verdaccio does not allow you to publish packages when the client is offline. This can be overridden by setting this value to _true_.
+Before it accepts a publish, Verdaccio asks the [uplinks](uplinks.md) listed in the package's `proxy` whether the version being published already exists there:
+
+- If an uplink already has **that same version**, the publish is refused with `409 Conflict`, so a local package cannot replace a version that is public upstream.
+- A version the uplinks do not have is published, even when the package name exists upstream. This is what makes [overriding a public package](best-practices.md#override-public-packages) possible.
+- If an uplink cannot be checked (a network error, a timeout, or any answer other than `404`), the publish is refused with `503 Service Unavailable`, because the version cannot be confirmed as free.
+- A package without `proxy` is never looked up.
+
+When a publish is refused because of an uplink, the server log names the uplink and the reason:
+
+```
+warn --- publish of foo refused, uplink npmjs could not be checked: timeout
+```
+
+`publish.allow_offline` decides whether a publish depends on that lookup:
 
 ```yaml
 publish:
   allow_offline: false
 ```
+
+| Value             | Behaviour                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| `false` (default) | The uplinks are asked on every publish, and the publish is refused when one of them cannot be checked.                       |
+| `true`            | Publishing does not depend on the uplinks. Use it when the registry cannot reach them, for example in an air-gapped network. |
+
+:::info `allow_offline: true` in 6.x and 7.x
+
+- **6.x** still asks the uplinks when `allow_offline` is `true` and only ignores their failures.
+- **7.x** skips the lookup entirely when `allow_offline` is `true`, so a version that exists upstream is not detected.
+
+:::
 
 ### Checking Package Ownership {#check-owner}
 
