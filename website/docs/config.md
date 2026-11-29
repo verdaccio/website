@@ -477,7 +477,7 @@ Before it accepts a publish, Verdaccio asks the [uplinks](uplinks.md) listed in 
 
 - If an uplink already has **that same version**, the publish is refused with `409 Conflict`, so a local package cannot replace a version that is public upstream.
 - A version the uplinks do not have is published, even when the package name exists upstream. This is what makes [overriding a public package](best-practices.md#override-public-packages) possible.
-- If an uplink cannot be checked (a network error, a timeout, or any answer other than `404`), the publish is refused with `503 Service Unavailable`, because the version cannot be confirmed as free.
+- If an uplink cannot be checked (a network error, a timeout, or an error response other than `404`), the publish is refused with `503 Service Unavailable`, because the version cannot be confirmed as free.
 - A package without `proxy` is never looked up.
 
 When a publish is refused because of an uplink, the server log names the uplink and the reason:
