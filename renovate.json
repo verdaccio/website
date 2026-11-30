@@ -1,7 +1,7 @@
 {
   "extends": ["config:base", "helpers:pinGitHubActionDigests"],
   "prConcurrentLimit": 1,
-  "minimumReleaseAge": "30 days",
+  "minimumReleaseAge": "3 days",
   "baseBranches": ["master"],
   "semanticCommitType": "fix",
   "major": true,
