@@ -787,16 +787,17 @@ flags:
 
 The flags currently available are:
 
-| Flag              | Lines    | What it enables                                                         |
-| ----------------- | -------- | ----------------------------------------------------------------------- |
-| `changePassword`  | 6.x, 7.x | [changing a password](change-password.md) from the web UI               |
-| `createUser`      | 6.x, 7.x | [user registration](user-registration.md) from the web UI               |
-| `webLogin`        | 6.x, 7.x | [browser-based login](web-login.md) for the CLI                         |
-| `stage`           | **7.x**  | [staged publishing](staged-publishing.md) (`npm stage`)                 |
-| `tfa`             | **7.x**  | [two-factor authentication](two-factor-authentication.md)               |
-| `tarballMetadata` | **7.x**  | [per-version READMEs and dist stats from tarballs](tarball-metadata.md) |
+| Flag              | Lines    | What it enables                                                                |
+| ----------------- | -------- | ------------------------------------------------------------------------------ |
+| `changePassword`  | 6.x, 7.x | [changing a password](change-password.md) from the web UI                      |
+| `createUser`      | 6.x, 7.x | [user registration](user-registration.md) from the web UI                      |
+| `webLogin`        | 6.x, 7.x | [browser-based login](web-login.md) for the CLI                                |
+| `stage`           | **7.x**  | [staged publishing](staged-publishing.md) (`npm stage`)                        |
+| `tfa`             | **7.x**  | [two-factor authentication](two-factor-authentication.md)                      |
+| `tarballMetadata` | **7.x**  | [per-version READMEs and dist stats from tarballs](tarball-metadata.md)        |
+| `signatures`      | **7.x**  | [registry signatures and provenance](provenance.md) for `npm audit signatures` |
 
-`stage`, `tfa` and `tarballMetadata` are not available in **6.x**, which does not receive new features.
+`stage`, `tfa`, `tarballMetadata` and `signatures` are not available in **6.x**, which does not receive new features. `signatures` reads its signing key from `security.signing`, described on its page.
 
 :::note `searchRemote` does nothing
 You may find a `searchRemote` flag in old configuration files and in the 6.x type

@@ -9,6 +9,7 @@ module.exports = {
         'installation',
         'what-is-verdaccio',
         'cli',
+        'admin-cli',
         {
           type: 'category',
           label: 'Setting up Verdaccio',
@@ -43,6 +44,7 @@ module.exports = {
           items: [
             'two-factor-authentication',
             'staged-publishing',
+            'provenance',
             'tarball-metadata',
             'web-login',
             'user-registration',
