@@ -88,7 +88,7 @@ permissions of the file system instead.
 | `storage migrate` | Copy the storage and its database to another directory                                   | Writes the target   |
 | `storage backup`  | Copy the storage to a new, empty location                                                | Writes the target   |
 | `storage stats`   | Count packages and measure disk usage                                                    | No                  |
-| `storage sign`    | Sign the versions published before a [signing key](provenance.md#signing) was configured | Yes                 |
+| `storage sign`    | Sign the versions published before a [signing key](signatures.md#signing) was configured | Yes                 |
 
 ### `storage cache` {#storage-cache}
 
@@ -172,7 +172,7 @@ verdaccio-admin storage stats
 
 Signs the versions published to the registry that the active signing key has not signed
 yet. It needs the `signatures` flag and a `security.signing.key`; the page on
-[signatures and provenance](provenance.md#signing) explains what is signed and when to run
+[registry signatures](signatures.md#signing) explains what is signed and when to run
 it.
 
 ```bash

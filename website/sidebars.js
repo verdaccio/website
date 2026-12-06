@@ -44,7 +44,12 @@ module.exports = {
           items: [
             'two-factor-authentication',
             'staged-publishing',
-            'provenance',
+            {
+              type: 'category',
+              label: 'Registry signatures',
+              link: { type: 'doc', id: 'signatures' },
+              items: ['provenance'],
+            },
             'tarball-metadata',
             'web-login',
             'user-registration',
