@@ -6,6 +6,7 @@ description: 'The experimental signatures flag: verify proxied packages with npm
 
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
+import SigningFlow from '@site/src/components/diagrams/SigningFlow';
 
 A **registry signature** (`dist.signatures`) is a statement by the registry over the name,
 the version and the tarball integrity of a published version. `npm audit signatures`
@@ -212,6 +213,8 @@ unsigned one as `missing registry signature`:
 
 With a signing key configured, Verdaccio signs each version at the moment it is published.
 It does not trust the integrity declared by the client: it hashes the tarball it received.
+
+<SigningFlow />
 
 ```mermaid
 sequenceDiagram

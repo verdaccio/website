@@ -32,18 +32,19 @@
   font-family: var(--ifm-font-family-base);
 }
 
-.mobile {
+// .svg.mobile, not .mobile: the bundler may emit these rules before .svg
+.svg.mobile {
   display: none;
   max-width: 400px;
   margin: 0 auto;
 }
 
 @media (max-width: 700px) {
-  .desktop {
+  .svg.desktop {
     display: none;
   }
 
-  .mobile {
+  .svg.mobile {
     display: block;
   }
 }
@@ -226,7 +227,10 @@
 .showD,
 .showE,
 .showF,
-.showG {
+.showG,
+.capP1,
+.capP2,
+.capP3 {
   opacity: 0;
 }
 
@@ -236,7 +240,10 @@
 .showE,
 .showF,
 .showG,
-.capC {
+.showP1,
+.showP2,
+.capC,
+.capP4 {
   opacity: 1;
 }
 
@@ -364,6 +371,56 @@
   }
   .capC {
     animation: winCapC $loop linear infinite;
+    opacity: 0;
+  }
+
+  // attestations diagram: five hops and four captions on their own timeline
+  @include slot(slotP1, 2, 12);
+  @include slot(slotP2, 20, 30);
+  @include slot(slotP3, 32, 42);
+  @include slot(slotP4, 46, 56);
+  @include slot(slotP5, 60, 70);
+  @include window(winP1, 13, 95);
+  @include window(winP2, 57, 72);
+  @include window(winCapP1, 4, 15);
+  @include window(winCapP2, 21, 42);
+  @include window(winCapP3, 48, 69);
+  @include window(winCapP4, 75, 95);
+
+  .pktP1 {
+    animation: slotP1 $loop linear infinite;
+  }
+  .pktP2 {
+    animation: slotP2 $loop linear infinite;
+  }
+  .pktP3 {
+    animation: slotP3 $loop linear infinite;
+  }
+  .pktP4 {
+    animation: slotP4 $loop linear infinite;
+  }
+  .pktP5 {
+    animation: slotP5 $loop linear infinite;
+  }
+  .showP1 {
+    animation: winP1 $loop linear infinite;
+    opacity: 0;
+  }
+  .showP2 {
+    animation: winP2 $loop linear infinite;
+    opacity: 0;
+  }
+  .capP1 {
+    animation: winCapP1 $loop linear infinite;
+  }
+  .capP2 {
+    animation: winCapP2 $loop linear infinite;
+  }
+  .capP3 {
+    animation: winCapP3 $loop linear infinite;
+  }
+  .capP4 {
+    animation: winCapP4 $loop linear infinite;
     opacity: 0;
   }
 }

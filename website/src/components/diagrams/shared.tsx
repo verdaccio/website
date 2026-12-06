@@ -111,7 +111,7 @@ export const Root = ({ children }: { children: React.ReactNode }): React.ReactEl
 );
 
 type CaptionProps = {
-  cls: 'capA' | 'capB' | 'capC';
+  cls: 'capA' | 'capB' | 'capC' | 'capP1' | 'capP2' | 'capP3' | 'capP4';
   lines: string[];
   x: number;
   y: number;
@@ -172,6 +172,19 @@ export const MOBILE: Layout = {
   targetIn: [60, 180, 300].map((x): Pt => [x, 400]),
   captionPos: [180, 540],
   captionLh: 20,
+};
+
+// single target: one box on the far side of the core
+export const DESKTOP_ONE: Layout = {
+  ...DESKTOP,
+  targets: [{ x: 720, y: 160, w: 260, h: 100 }],
+  targetIn: [[720, 210]],
+};
+
+export const MOBILE_ONE: Layout = {
+  ...MOBILE,
+  targets: [{ x: 110, y: 400, w: 140, h: 100 }],
+  targetIn: [[180, 400]],
 };
 
 export const rails = (l: Layout): React.ReactElement => (
