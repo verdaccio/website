@@ -4,6 +4,9 @@ title: 'Signatures and provenance'
 description: 'The experimental signatures flag: verify proxied packages with npm audit signatures, sign the packages published to Verdaccio, and accept npm publish --provenance.'
 ---
 
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
 A registry can attach two things to a published version: a **registry signature**
 (`dist.signatures`) over the package name, version and tarball integrity, and a **provenance
 attestation** (`dist.attestations`) that links the tarball to the repository, commit and
@@ -35,6 +38,72 @@ restart the registry after changing it. A key that cannot be read, that is not a
 key in PEM format, or whose `expires` date has passed stops the registry at startup instead
 of serving unsigned packages; the error names the option that failed, for example
 `security.signing.previous[0].key`.
+
+### Checking that it works {#checking}
+
+Three checks, from the registry to the client.
+
+**The key is loaded.** At startup the registry logs the id of the active key:
+
+```text
+info --- registry signing key loaded SHA256:bMQLpMif...AnpPQ
+```
+
+**The key is served.** The registry's own key comes first, ahead of the uplink keys. An
+`expires` of `null` means the key has no expiry date:
+
+```bash
+curl -s http://localhost:4873/-/npm/v1/keys
+```
+
+```text
+{
+  "keys": [
+    { "expires": null, "keyid": "SHA256:bMQLpMif...AnpPQ", ... },
+    { "expires": "2025-01-29T00:00:00.000Z", "keyid": "SHA256:jl3bwswu...1kzA", ... },
+    { "expires": null, "keyid": "SHA256:DhQ8wR5A...C7U", ... }
+  ]
+}
+```
+
+**A client verifies it.** Publish a package, install it from the registry together with one
+that comes from the uplink, and audit the project:
+
+<Tabs groupId="package-manager">
+<TabItem value="pnpm" label="pnpm" default>
+
+```bash
+pnpm audit signatures
+```
+
+</TabItem>
+<TabItem value="npm" label="npm">
+
+```bash
+npm audit signatures
+```
+
+</TabItem>
+</Tabs>
+
+```text
+3 packages have verified registry signatures
+```
+
+npm also warns that fetching the keys through TUF failed and that it asks the registry
+directly. That is expected: TUF is only used for registry.npmjs.org.
+
+If the second check only lists the uplink keys, the registry did not read the signing
+configuration:
+
+| Startup log                                                      | Cause                                                           |
+| ---------------------------------------------------------------- | --------------------------------------------------------------- |
+| `security.signing is ignored while flags.signatures is disabled` | The flag is off                                                 |
+| Neither that warning nor `registry signing key loaded`           | `security` is not a top-level section of the configuration file |
+
+The second case is silent because YAML gives no error: a `security` block indented under
+another section, such as `server`, is read as part of that section and never reaches the
+signing code. Check that `security:` starts at the first column.
 
 ## How it works {#how-it-works}
 
