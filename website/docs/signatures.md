@@ -13,8 +13,9 @@ the version and the tarball integrity of a published version. `npm audit signatu
 verifies it. With the `signatures` flag, Verdaccio serves the signatures of proxied packages
 and signs the packages published to it.
 
-The same flag covers **provenance attestations**, which link a tarball to the repository and
-workflow that built it. They are described in [provenance](provenance.md).
+The same flag relays the **provenance attestations** of proxied packages, which link a
+tarball to the repository and workflow that built it. See
+[provenance of proxied packages](provenance.md).
 
 :::caution
 This is an experimental feature behind the `signatures` flag, **7.x** only and not

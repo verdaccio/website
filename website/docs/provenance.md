@@ -1,7 +1,8 @@
 ---
 id: provenance
-title: 'Provenance'
-description: 'Provenance attestations behind the experimental signatures flag: Verdaccio relays the attestations of proxied packages. Publishing with provenance is not supported yet.'
+title: 'Provenance of proxied packages'
+sidebar_label: 'Proxied provenance'
+description: 'Behind the experimental signatures flag, Verdaccio relays the provenance attestations of proxied packages. Publishing to Verdaccio with provenance is not supported yet.'
 ---
 
 import AttestationsFlow from '@site/src/components/diagrams/AttestationsFlow';
@@ -11,8 +12,12 @@ to the repository, the commit and the workflow that built it. It complements the
 [registry signature](signatures.md): the signature says which tarball the registry serves,
 the attestation says where that tarball was built. `npm audit signatures` verifies both.
 
+Verdaccio supports provenance **for proxied packages only**: it relays the attestations its
+uplinks hold, so they verify through the registry. It does not accept provenance for the
+packages published to it; see [publishing with provenance](#publish).
+
 :::caution
-Provenance is part of the experimental `signatures` flag, **7.x** only and not available in
+Relaying provenance is part of the experimental `signatures` flag, **7.x** only and not available in
 **6.x**. It has no option of its own: [enable the flag](signatures.md#enabling) to use it.
 The flag, the routes it registers or their behaviour may change in a future release.
 :::
