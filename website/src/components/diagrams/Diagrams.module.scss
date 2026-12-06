@@ -225,7 +225,8 @@
 .showC,
 .showD,
 .showE,
-.showF {
+.showF,
+.showG {
   opacity: 0;
 }
 
@@ -234,6 +235,7 @@
 .showC,
 .showE,
 .showF,
+.showG,
 .capC {
   opacity: 1;
 }
@@ -298,6 +300,7 @@
   @include window(winTplA, 13, 34);
   @include window(winTplB, 36, 94);
   @include window(winDeliver, 52, 94);
+  @include window(winVerify, 72, 94);
   @include window(winDim, 37, 92, 1, 0.45);
   @include window(winCapA, 4, 28);
   @include window(winCapB, 33, 54);
@@ -343,6 +346,10 @@
   }
   .showF {
     animation: winDeliver $loop linear infinite;
+    opacity: 0;
+  }
+  .showG {
+    animation: winVerify $loop linear infinite;
     opacity: 0;
   }
   .dim {
