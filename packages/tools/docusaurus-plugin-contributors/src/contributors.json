@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:43:01.907Z",
+  "generatedAt": "2026-12-11T19:18:31.527Z",
   "organization": "verdaccio",
   "totals": {
     "contributors": 451,
@@ -1684,11 +1684,11 @@
           "contributions": 1
         },
         {
-          "name": "verdaccio-aws-s3-storage",
+          "name": "website",
           "contributions": 1
         },
         {
-          "name": "website",
+          "name": "verdaccio-aws-s3-storage",
           "contributions": 1
         }
       ],
@@ -7531,10 +7531,10 @@
       "full_name": "verdaccio/verdaccio",
       "html_url": "https://github.com/verdaccio/verdaccio",
       "description": "A lightweight Node.js private proxy registry",
-      "stargazers_count": 18036,
+      "stargazers_count": 18049,
       "archived": false,
       "language": "TypeScript",
-      "pushed_at": "2026-12-06T19:43:14Z"
+      "pushed_at": "2026-12-11T19:13:14Z"
     },
     {
       "name": "verdaccio-audit",
@@ -7655,7 +7655,7 @@
       "stargazers_count": 37,
       "archived": false,
       "language": "TypeScript",
-      "pushed_at": "2026-12-07T05:05:39Z"
+      "pushed_at": "2026-12-07T21:58:02Z"
     },
     {
       "name": "yarn-plugin-npm",
