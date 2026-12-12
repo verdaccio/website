@@ -760,6 +760,8 @@ filters:
         versions: '3.0.1'
 ```
 
+If a rule hides the version `latest` points to, `latest` moves to the newest stable version of the same major line (hiding `5.2.1` gives `5.2.0`, not a later `4.x`), and falls back to the newest remaining version only when that line has none left. Other dist-tags are not recomputed.
+
 See the [plugin README](https://www.npmjs.com/package/@verdaccio/package-filter) for manifest cleanup behavior and debug namespaces.
 
 ### Feature Flags (former Experiments) {#experiments}
