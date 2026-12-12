@@ -48,6 +48,7 @@ date** — start from [configuration](/docs/configuration) and [installation](/d
 - [Private npm Repositories](https://dev.to/ernestohs/private-npm-repositories-5e48)
 - [Setup local Verdaccio server to release NPM packages](https://egghead.io/setup-local-verdaccio-server-to-release-npm-packages~cwwyt)
 - [Using private npm packages - Expo Documentation](https://docs.expo.dev/build-reference/private-npm-packages/)
+- [Host a private npm registry with Verdaccio](https://weeny.cloud/recipes/verdaccio)
 
 ### Japanese {#japanese}
 
