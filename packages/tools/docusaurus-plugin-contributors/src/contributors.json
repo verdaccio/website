@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T19:18:31.527Z",
+  "generatedAt": "2026-12-18T00:01:03.266Z",
   "organization": "verdaccio",
   "totals": {
-    "contributors": 451,
-    "contributions": 8470,
+    "contributors": 452,
+    "contributions": 8475,
     "repositories": 36
   },
   "contributors": [
@@ -12,15 +12,15 @@
       "login": "juanpicado",
       "avatar_url": "https://avatars.githubusercontent.com/u/558752?v=4",
       "html_url": "https://github.com/juanpicado",
-      "contributions": 5901,
+      "contributions": 5903,
       "repositories": [
         {
           "name": "verdaccio",
-          "contributions": 3270
+          "contributions": 3271
         },
         {
           "name": "website",
-          "contributions": 634
+          "contributions": 635
         },
         {
           "name": "monorepo",
@@ -156,7 +156,7 @@
         }
       ],
       "firstContributionAt": "2016-08-07T00:00:00.000Z",
-      "lastContributionAt": "2026-12-06T00:00:00.000Z"
+      "lastContributionAt": "2026-12-13T00:00:00.000Z"
     },
     {
       "id": 999113,
@@ -197,11 +197,11 @@
           "contributions": 5
         },
         {
-          "name": "file-locking",
+          "name": "local-storage",
           "contributions": 3
         },
         {
-          "name": "local-storage",
+          "name": "file-locking",
           "contributions": 3
         },
         {
@@ -354,11 +354,11 @@
       "login": "dianmorales",
       "avatar_url": "https://avatars.githubusercontent.com/u/558740?v=4",
       "html_url": "https://github.com/dianmorales",
-      "contributions": 70,
+      "contributions": 71,
       "repositories": [
         {
           "name": "verdaccio",
-          "contributions": 50
+          "contributions": 51
         },
         {
           "name": "charts",
@@ -394,7 +394,7 @@
         }
       ],
       "firstContributionAt": "2021-01-31T00:00:00.000Z",
-      "lastContributionAt": "2026-11-29T00:00:00.000Z"
+      "lastContributionAt": "2026-12-06T00:00:00.000Z"
     },
     {
       "id": 20119184,
@@ -1355,11 +1355,11 @@
       "contributions": 4,
       "repositories": [
         {
-          "name": "ui",
+          "name": "website",
           "contributions": 2
         },
         {
-          "name": "website",
+          "name": "ui",
           "contributions": 2
         }
       ],
@@ -1548,11 +1548,11 @@
           "contributions": 1
         },
         {
-          "name": "ui",
+          "name": "website",
           "contributions": 1
         },
         {
-          "name": "website",
+          "name": "ui",
           "contributions": 1
         }
       ],
@@ -1684,11 +1684,11 @@
           "contributions": 1
         },
         {
-          "name": "website",
+          "name": "verdaccio-aws-s3-storage",
           "contributions": 1
         },
         {
-          "name": "verdaccio-aws-s3-storage",
+          "name": "website",
           "contributions": 1
         }
       ],
@@ -1752,8 +1752,8 @@
           "contributions": 2
         }
       ],
-      "firstContributionAt": "2018-06-03T00:00:00.000Z",
-      "lastContributionAt": "2018-06-03T00:00:00.000Z"
+      "firstContributionAt": "2018-06-04T08:06:09Z",
+      "lastContributionAt": "2018-06-04T08:49:30Z"
     },
     {
       "id": 161571,
@@ -1963,8 +1963,8 @@
           "contributions": 2
         }
       ],
-      "firstContributionAt": "2017-03-05T00:00:00.000Z",
-      "lastContributionAt": "2017-03-19T00:00:00.000Z"
+      "firstContributionAt": "2017-03-06T08:33:52Z",
+      "lastContributionAt": "2017-03-22T08:55:35Z"
     },
     {
       "id": 12616025,
@@ -2023,8 +2023,8 @@
           "contributions": 2
         }
       ],
-      "firstContributionAt": "2018-01-14T00:00:00.000Z",
-      "lastContributionAt": "2018-01-14T00:00:00.000Z"
+      "firstContributionAt": "2018-01-15T22:15:42Z",
+      "lastContributionAt": "2018-01-15T22:20:30Z"
     },
     {
       "id": 11404065,
@@ -2207,8 +2207,8 @@
           "contributions": 2
         }
       ],
-      "firstContributionAt": "2017-09-07T02:53:26Z",
-      "lastContributionAt": "2017-09-07T06:14:38Z"
+      "firstContributionAt": "2017-09-03T00:00:00.000Z",
+      "lastContributionAt": "2017-09-03T00:00:00.000Z"
     },
     {
       "id": 47413,
@@ -2309,6 +2309,21 @@
       "lastContributionAt": "2026-04-12T00:00:00.000Z"
     },
     {
+      "id": 5954979,
+      "login": "lsobolew",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5954979?v=4",
+      "html_url": "https://github.com/lsobolew",
+      "contributions": 2,
+      "repositories": [
+        {
+          "name": "verdaccio",
+          "contributions": 2
+        }
+      ],
+      "firstContributionAt": "2026-11-01T00:00:00.000Z",
+      "lastContributionAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
       "id": 49131888,
       "login": "Marin-Kitagawa",
       "avatar_url": "https://avatars.githubusercontent.com/u/49131888?v=4",
@@ -2319,7 +2334,9 @@
           "name": "verdaccio",
           "contributions": 2
         }
-      ]
+      ],
+      "firstContributionAt": "2022-08-21T00:00:00.000Z",
+      "lastContributionAt": "2022-08-21T00:00:00.000Z"
     },
     {
       "id": 3189424,
@@ -2431,8 +2448,8 @@
           "contributions": 2
         }
       ],
-      "firstContributionAt": "2017-05-14T00:00:00.000Z",
-      "lastContributionAt": "2017-05-14T00:00:00.000Z"
+      "firstContributionAt": "2017-05-20T17:44:41Z",
+      "lastContributionAt": "2017-05-20T17:52:19Z"
     },
     {
       "id": 172697,
@@ -2461,8 +2478,8 @@
           "contributions": 2
         }
       ],
-      "firstContributionAt": "2019-02-11T18:50:11Z",
-      "lastContributionAt": "2019-02-12T23:32:50Z"
+      "firstContributionAt": "2019-02-10T00:00:00.000Z",
+      "lastContributionAt": "2019-02-10T00:00:00.000Z"
     },
     {
       "id": 465522,
@@ -2476,8 +2493,8 @@
           "contributions": 2
         }
       ],
-      "firstContributionAt": "2017-09-24T00:00:00.000Z",
-      "lastContributionAt": "2018-05-27T00:00:00.000Z"
+      "firstContributionAt": "2017-09-27T11:58:41Z",
+      "lastContributionAt": "2018-05-29T12:28:23Z"
     },
     {
       "id": 10939697,
@@ -2679,8 +2696,8 @@
           "contributions": 2
         }
       ],
-      "firstContributionAt": "2025-10-19T14:16:16Z",
-      "lastContributionAt": "2026-03-25T22:06:49Z"
+      "firstContributionAt": "2025-10-19T00:00:00.000Z",
+      "lastContributionAt": "2026-03-22T00:00:00.000Z"
     },
     {
       "id": 7049,
@@ -5115,21 +5132,6 @@
       "lastContributionAt": "2017-06-19T04:12:36Z"
     },
     {
-      "id": 5954979,
-      "login": "lsobolew",
-      "avatar_url": "https://avatars.githubusercontent.com/u/5954979?v=4",
-      "html_url": "https://github.com/lsobolew",
-      "contributions": 1,
-      "repositories": [
-        {
-          "name": "verdaccio",
-          "contributions": 1
-        }
-      ],
-      "firstContributionAt": "2026-11-07T10:45:49Z",
-      "lastContributionAt": "2026-11-07T10:45:49Z"
-    },
-    {
       "id": 21959383,
       "login": "machadovilaca",
       "avatar_url": "https://avatars.githubusercontent.com/u/21959383?v=4",
@@ -7198,6 +7200,21 @@
       "lastContributionAt": "2018-10-07T18:35:31Z"
     },
     {
+      "id": 55650732,
+      "login": "yuminn-k",
+      "avatar_url": "https://avatars.githubusercontent.com/u/55650732?v=4",
+      "html_url": "https://github.com/yuminn-k",
+      "contributions": 1,
+      "repositories": [
+        {
+          "name": "verdaccio",
+          "contributions": 1
+        }
+      ],
+      "firstContributionAt": "2026-12-12T08:21:17Z",
+      "lastContributionAt": "2026-12-12T08:21:17Z"
+    },
+    {
       "id": 444503,
       "login": "yurtaev",
       "avatar_url": "https://avatars.githubusercontent.com/u/444503?v=4",
@@ -7465,7 +7482,7 @@
       "full_name": "verdaccio/monorepo",
       "html_url": "https://github.com/verdaccio/monorepo",
       "description": "🏰 Core dependencies and plugins for verdaccio 6.x branch ⚠️ DEPRECATED",
-      "stargazers_count": 85,
+      "stargazers_count": 83,
       "archived": true,
       "language": null,
       "pushed_at": "2026-05-14T15:25:43Z"
@@ -7531,10 +7548,10 @@
       "full_name": "verdaccio/verdaccio",
       "html_url": "https://github.com/verdaccio/verdaccio",
       "description": "A lightweight Node.js private proxy registry",
-      "stargazers_count": 18049,
+      "stargazers_count": 18053,
       "archived": false,
       "language": "TypeScript",
-      "pushed_at": "2026-12-11T19:13:14Z"
+      "pushed_at": "2026-12-17T23:44:13Z"
     },
     {
       "name": "verdaccio-audit",
@@ -7622,7 +7639,7 @@
       "stargazers_count": 18,
       "archived": false,
       "language": "TypeScript",
-      "pushed_at": "2026-10-22T06:53:33Z"
+      "pushed_at": "2026-12-17T06:52:57Z"
     },
     {
       "name": "verdaccio-htpasswd",
@@ -7655,7 +7672,7 @@
       "stargazers_count": 37,
       "archived": false,
       "language": "TypeScript",
-      "pushed_at": "2026-12-07T21:58:02Z"
+      "pushed_at": "2026-12-17T22:32:03Z"
     },
     {
       "name": "yarn-plugin-npm",

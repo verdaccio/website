@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-11T19:17:34.161Z",
+  "generatedAt": "2026-12-17T23:59:36.964Z",
   "releases": [
     {
       "tag": "latest",
       "channel": "stable",
-      "version": "7.1.3",
-      "publishedAt": "2026-11-29T18:07:19.927Z",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/v7.1.3"
+      "version": "7.2.0",
+      "publishedAt": "2026-12-12T08:44:26.303Z",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/v7.2.0"
     },
     {
       "tag": "latest-6",
       "channel": "maintenance",
-      "version": "6.11.4",
-      "publishedAt": "2026-11-29T19:15:27.897Z",
-      "url": "https://github.com/verdaccio/verdaccio/releases/tag/v6.11.4"
+      "version": "6.11.5",
+      "publishedAt": "2026-12-17T23:47:18.864Z",
+      "url": "https://github.com/verdaccio/verdaccio/releases/tag/v6.11.5"
     },
     {
       "tag": "next-9",
       "channel": "experimental",
-      "version": "9.0.0-next-9.47",
-      "publishedAt": "2026-11-29T15:36:22.500Z",
-      "url": "https://www.npmjs.com/package/verdaccio/v/9.0.0-next-9.47"
+      "version": "9.0.0-next-9.50",
+      "publishedAt": "2026-12-17T18:53:46.384Z",
+      "url": "https://www.npmjs.com/package/verdaccio/v/9.0.0-next-9.50"
     }
   ]
 }
