@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:01:03.266Z",
+  "generatedAt": "2026-12-18T14:20:12.629Z",
   "organization": "verdaccio",
   "totals": {
     "contributors": 452,
@@ -197,11 +197,11 @@
           "contributions": 5
         },
         {
-          "name": "local-storage",
+          "name": "file-locking",
           "contributions": 3
         },
         {
-          "name": "file-locking",
+          "name": "local-storage",
           "contributions": 3
         },
         {
@@ -1355,11 +1355,11 @@
       "contributions": 4,
       "repositories": [
         {
-          "name": "website",
+          "name": "ui",
           "contributions": 2
         },
         {
-          "name": "ui",
+          "name": "website",
           "contributions": 2
         }
       ],
@@ -1548,11 +1548,11 @@
           "contributions": 1
         },
         {
-          "name": "website",
+          "name": "ui",
           "contributions": 1
         },
         {
-          "name": "ui",
+          "name": "website",
           "contributions": 1
         }
       ],
@@ -7548,7 +7548,7 @@
       "full_name": "verdaccio/verdaccio",
       "html_url": "https://github.com/verdaccio/verdaccio",
       "description": "A lightweight Node.js private proxy registry",
-      "stargazers_count": 18053,
+      "stargazers_count": 18055,
       "archived": false,
       "language": "TypeScript",
       "pushed_at": "2026-12-17T23:44:13Z"
@@ -7672,7 +7672,7 @@
       "stargazers_count": 37,
       "archived": false,
       "language": "TypeScript",
-      "pushed_at": "2026-12-17T22:32:03Z"
+      "pushed_at": "2026-12-18T06:09:27Z"
     },
     {
       "name": "yarn-plugin-npm",
