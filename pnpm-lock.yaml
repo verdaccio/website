@@ -425,11 +425,11 @@ importers:
         specifier: 14.0.0-next-9.16
         version: 14.0.0-next-9.16
       docusaurus-plugin-llms:
-        specifier: 0.6.0
-        version: 0.6.0(@docusaurus/core@3.10.2(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.0))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(esbuild@0.28.2)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@8.1.1)(typescript@7.0.2))
+        specifier: 0.6.1
+        version: 0.6.1(@docusaurus/core@3.10.2(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.0))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(esbuild@0.28.2)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@8.1.1)(typescript@7.0.2))
       docusaurus-plugin-sass:
         specifier: 0.2.7
-        version: 0.2.7(@docusaurus/core@3.10.2(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.0))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(esbuild@0.28.2)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@8.1.1)(typescript@7.0.2))(sass@1.105.1)(webpack@5.103.0(esbuild@0.28.2))
+        version: 0.2.7(@docusaurus/core@3.10.2(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.0))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(esbuild@0.28.2)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@8.1.1)(typescript@7.0.2))(sass@1.105.2)(webpack@5.103.0(esbuild@0.28.2))
       prism-react-renderer:
         specifier: 2.4.1
         version: 2.4.1(react@19.3.0)
@@ -437,11 +437,11 @@ importers:
         specifier: 4.0.2
         version: 4.0.2(webpack@5.103.0(esbuild@0.28.2))
       sass:
-        specifier: 1.105.1
-        version: 1.105.1
+        specifier: 1.105.2
+        version: 1.105.2
       sass-loader:
         specifier: 17.0.1
-        version: 17.0.1(sass@1.105.1)(webpack@5.103.0(esbuild@0.28.2))
+        version: 17.0.1(sass@1.105.2)(webpack@5.103.0(esbuild@0.28.2))
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -4820,8 +4820,8 @@ packages:
       react: ^16.8.4 || ^17 || ^18 || ^19
       react-dom: ^16.8.4 || ^17 || ^18 || ^19
 
-  docusaurus-plugin-llms@0.6.0:
-    resolution: {integrity: sha512-v9I6QEJLujkmtKjfWZ/SniWu7oOGZd0JUkyxO5MaFU09+qZHjQuraYuJZ+2AoZdesrrcktgDmZtqPL/sJtHe6A==}
+  docusaurus-plugin-llms@0.6.1:
+    resolution: {integrity: sha512-elqTn7httrRG20g1mfzTtWZjLVpXMNKO2IS9R84dxiIp7QjAcDuubLp6/bvpe3umHdPnEXHJKhNOpTY+wnQa1Q==}
     engines: {node: '>=18.0'}
     peerDependencies:
       '@docusaurus/core': ^3.0.0
@@ -7368,8 +7368,8 @@ packages:
       webpack:
         optional: true
 
-  sass@1.105.1:
-    resolution: {integrity: sha512-1CnAWPyrrnVQzXGB/DUep1vYCKCm1CIBr+YxjjiW6wk9qtzemnGP4qicH56T2F9S4Hjtv/Ne3jDz8JqfdDU4oA==}
+  sass@1.105.2:
+    resolution: {integrity: sha512-KxW6ZKZiBKWK3ziQ4YZ3cpqo8/1TlHXE8t9nBNvGDZFoBFbk2MD7RacxYFs8zy8hzeFwpFYkVyAhboi47uYPEQ==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -13536,18 +13536,18 @@ snapshots:
       unified: 9.2.2
       unist-util-is: 4.1.0
 
-  docusaurus-plugin-llms@0.6.0(@docusaurus/core@3.10.2(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.0))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(esbuild@0.28.2)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@8.1.1)(typescript@7.0.2)):
+  docusaurus-plugin-llms@0.6.1(@docusaurus/core@3.10.2(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.0))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(esbuild@0.28.2)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@8.1.1)(typescript@7.0.2)):
     dependencies:
       '@docusaurus/core': 3.10.2(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.0))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(esbuild@0.28.2)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@8.1.1)(typescript@7.0.2)
       gray-matter: 4.0.3
       minimatch: 9.0.3
       yaml: 2.8.1
 
-  docusaurus-plugin-sass@0.2.7(@docusaurus/core@3.10.2(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.0))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(esbuild@0.28.2)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@8.1.1)(typescript@7.0.2))(sass@1.105.1)(webpack@5.103.0(esbuild@0.28.2)):
+  docusaurus-plugin-sass@0.2.7(@docusaurus/core@3.10.2(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.0))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(esbuild@0.28.2)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@8.1.1)(typescript@7.0.2))(sass@1.105.2)(webpack@5.103.0(esbuild@0.28.2)):
     dependencies:
       '@docusaurus/core': 3.10.2(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.0))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(esbuild@0.28.2)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@8.1.1)(typescript@7.0.2)
-      sass: 1.105.1
-      sass-loader: 16.0.6(sass@1.105.1)(webpack@5.103.0(esbuild@0.28.2))
+      sass: 1.105.2
+      sass-loader: 16.0.6(sass@1.105.2)(webpack@5.103.0(esbuild@0.28.2))
     transitivePeerDependencies:
       - '@rspack/core'
       - node-sass
@@ -16611,19 +16611,19 @@ snapshots:
       parse-srcset: 1.0.2
       postcss: 8.5.30
 
-  sass-loader@16.0.6(sass@1.105.1)(webpack@5.103.0(esbuild@0.28.2)):
+  sass-loader@16.0.6(sass@1.105.2)(webpack@5.103.0(esbuild@0.28.2)):
     dependencies:
       neo-async: 2.6.2
     optionalDependencies:
-      sass: 1.105.1
+      sass: 1.105.2
       webpack: 5.103.0(esbuild@0.28.2)
 
-  sass-loader@17.0.1(sass@1.105.1)(webpack@5.103.0(esbuild@0.28.2)):
+  sass-loader@17.0.1(sass@1.105.2)(webpack@5.103.0(esbuild@0.28.2)):
     optionalDependencies:
-      sass: 1.105.1
+      sass: 1.105.2
       webpack: 5.103.0(esbuild@0.28.2)
 
-  sass@1.105.1:
+  sass@1.105.2:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.1.5
