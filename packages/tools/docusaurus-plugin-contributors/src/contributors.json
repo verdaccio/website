@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:20:12.629Z",
+  "generatedAt": "2026-12-22T20:09:33.876Z",
   "organization": "verdaccio",
   "totals": {
     "contributors": 452,
@@ -1612,11 +1612,11 @@
       "contributions": 3,
       "repositories": [
         {
-          "name": "verdaccio",
+          "name": "local-storage",
           "contributions": 1
         },
         {
-          "name": "local-storage",
+          "name": "verdaccio",
           "contributions": 1
         },
         {
@@ -1684,11 +1684,11 @@
           "contributions": 1
         },
         {
-          "name": "verdaccio-aws-s3-storage",
+          "name": "website",
           "contributions": 1
         },
         {
-          "name": "website",
+          "name": "verdaccio-aws-s3-storage",
           "contributions": 1
         }
       ],
@@ -7364,7 +7364,7 @@
       "stargazers_count": 82,
       "archived": false,
       "language": "Python",
-      "pushed_at": "2026-11-30T23:22:56Z"
+      "pushed_at": "2026-12-21T23:22:09Z"
     },
     {
       "name": "commons-api",
@@ -7383,7 +7383,7 @@
       "full_name": "verdaccio/docker-examples",
       "html_url": "https://github.com/verdaccio/docker-examples",
       "description": "🐳 ⛴A collection of Docker and Kubernetes examples for verdaccio",
-      "stargazers_count": 178,
+      "stargazers_count": 177,
       "archived": true,
       "language": null,
       "pushed_at": "2021-04-01T04:31:50Z"
@@ -7397,7 +7397,7 @@
       "stargazers_count": 5,
       "archived": false,
       "language": "TypeScript",
-      "pushed_at": "2026-12-04T19:38:20Z"
+      "pushed_at": "2026-12-19T12:51:40Z"
     },
     {
       "name": "eslint-config-verdaccio",
@@ -7441,7 +7441,7 @@
       "stargazers_count": 12,
       "archived": false,
       "language": "TypeScript",
-      "pushed_at": "2026-10-23T17:34:42Z"
+      "pushed_at": "2026-12-18T17:33:08Z"
     },
     {
       "name": "github-actions",
@@ -7548,10 +7548,10 @@
       "full_name": "verdaccio/verdaccio",
       "html_url": "https://github.com/verdaccio/verdaccio",
       "description": "A lightweight Node.js private proxy registry",
-      "stargazers_count": 18055,
+      "stargazers_count": 18060,
       "archived": false,
       "language": "TypeScript",
-      "pushed_at": "2026-12-17T23:44:13Z"
+      "pushed_at": "2026-12-22T20:01:33Z"
     },
     {
       "name": "verdaccio-audit",
@@ -7573,7 +7573,7 @@
       "stargazers_count": 3,
       "archived": false,
       "language": "TypeScript",
-      "pushed_at": "2026-11-22T04:42:34Z"
+      "pushed_at": "2026-12-20T04:41:50Z"
     },
     {
       "name": "verdaccio-aws-s3-storage",
@@ -7672,7 +7672,7 @@
       "stargazers_count": 37,
       "archived": false,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18T06:09:27Z"
+      "pushed_at": "2026-12-21T19:59:07Z"
     },
     {
       "name": "yarn-plugin-npm",
