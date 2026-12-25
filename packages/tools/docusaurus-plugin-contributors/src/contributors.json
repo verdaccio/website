@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:09:33.876Z",
+  "generatedAt": "2026-12-25T16:45:06.031Z",
   "organization": "verdaccio",
   "totals": {
     "contributors": 452,
@@ -237,11 +237,11 @@
           "contributions": 1
         },
         {
-          "name": "readme",
+          "name": "commons-api",
           "contributions": 1
         },
         {
-          "name": "commons-api",
+          "name": "readme",
           "contributions": 1
         }
       ],
@@ -1355,11 +1355,11 @@
       "contributions": 4,
       "repositories": [
         {
-          "name": "ui",
+          "name": "website",
           "contributions": 2
         },
         {
-          "name": "website",
+          "name": "ui",
           "contributions": 2
         }
       ],
@@ -1548,11 +1548,11 @@
           "contributions": 1
         },
         {
-          "name": "ui",
+          "name": "website",
           "contributions": 1
         },
         {
-          "name": "website",
+          "name": "ui",
           "contributions": 1
         }
       ],
@@ -1612,11 +1612,11 @@
       "contributions": 3,
       "repositories": [
         {
-          "name": "local-storage",
+          "name": "verdaccio",
           "contributions": 1
         },
         {
-          "name": "verdaccio",
+          "name": "local-storage",
           "contributions": 1
         },
         {
@@ -7551,7 +7551,7 @@
       "stargazers_count": 18060,
       "archived": false,
       "language": "TypeScript",
-      "pushed_at": "2026-12-22T20:01:33Z"
+      "pushed_at": "2026-12-25T12:36:39Z"
     },
     {
       "name": "verdaccio-audit",
@@ -7672,7 +7672,7 @@
       "stargazers_count": 37,
       "archived": false,
       "language": "TypeScript",
-      "pushed_at": "2026-12-21T19:59:07Z"
+      "pushed_at": "2026-12-23T04:52:16Z"
     },
     {
       "name": "yarn-plugin-npm",
