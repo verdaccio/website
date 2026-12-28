@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T16:45:06.031Z",
+  "generatedAt": "2026-12-28T09:46:39.246Z",
   "organization": "verdaccio",
   "totals": {
     "contributors": 452,
-    "contributions": 8475,
+    "contributions": 8480,
     "repositories": 36
   },
   "contributors": [
@@ -12,11 +12,11 @@
       "login": "juanpicado",
       "avatar_url": "https://avatars.githubusercontent.com/u/558752?v=4",
       "html_url": "https://github.com/juanpicado",
-      "contributions": 5903,
+      "contributions": 5904,
       "repositories": [
         {
           "name": "verdaccio",
-          "contributions": 3271
+          "contributions": 3272
         },
         {
           "name": "website",
@@ -156,7 +156,7 @@
         }
       ],
       "firstContributionAt": "2016-08-07T00:00:00.000Z",
-      "lastContributionAt": "2026-12-13T00:00:00.000Z"
+      "lastContributionAt": "2026-12-27T00:00:00.000Z"
     },
     {
       "id": 999113,
@@ -237,11 +237,11 @@
           "contributions": 1
         },
         {
-          "name": "commons-api",
+          "name": "readme",
           "contributions": 1
         },
         {
-          "name": "readme",
+          "name": "commons-api",
           "contributions": 1
         }
       ],
@@ -253,11 +253,11 @@
       "login": "mbtools",
       "avatar_url": "https://avatars.githubusercontent.com/u/59966492?v=4",
       "html_url": "https://github.com/mbtools",
-      "contributions": 332,
+      "contributions": 336,
       "repositories": [
         {
           "name": "verdaccio",
-          "contributions": 321
+          "contributions": 325
         },
         {
           "name": "website",
@@ -269,7 +269,7 @@
         }
       ],
       "firstContributionAt": "2022-08-14T00:00:00.000Z",
-      "lastContributionAt": "2026-11-15T00:00:00.000Z"
+      "lastContributionAt": "2026-12-27T00:00:00.000Z"
     },
     {
       "id": 6918450,
@@ -1355,11 +1355,11 @@
       "contributions": 4,
       "repositories": [
         {
-          "name": "website",
+          "name": "ui",
           "contributions": 2
         },
         {
-          "name": "ui",
+          "name": "website",
           "contributions": 2
         }
       ],
@@ -1548,11 +1548,11 @@
           "contributions": 1
         },
         {
-          "name": "website",
+          "name": "ui",
           "contributions": 1
         },
         {
-          "name": "ui",
+          "name": "website",
           "contributions": 1
         }
       ],
@@ -1684,11 +1684,11 @@
           "contributions": 1
         },
         {
-          "name": "website",
+          "name": "verdaccio-aws-s3-storage",
           "contributions": 1
         },
         {
-          "name": "verdaccio-aws-s3-storage",
+          "name": "website",
           "contributions": 1
         }
       ],
@@ -1895,8 +1895,8 @@
           "contributions": 2
         }
       ],
-      "firstContributionAt": "2017-04-09T00:00:00.000Z",
-      "lastContributionAt": "2017-04-09T00:00:00.000Z"
+      "firstContributionAt": "2017-04-09T14:05:31Z",
+      "lastContributionAt": "2017-04-12T00:17:24Z"
     },
     {
       "id": 21096842,
@@ -1963,8 +1963,8 @@
           "contributions": 2
         }
       ],
-      "firstContributionAt": "2017-03-06T08:33:52Z",
-      "lastContributionAt": "2017-03-22T08:55:35Z"
+      "firstContributionAt": "2017-03-05T00:00:00.000Z",
+      "lastContributionAt": "2017-03-19T00:00:00.000Z"
     },
     {
       "id": 12616025,
@@ -2023,8 +2023,8 @@
           "contributions": 2
         }
       ],
-      "firstContributionAt": "2018-01-15T22:15:42Z",
-      "lastContributionAt": "2018-01-15T22:20:30Z"
+      "firstContributionAt": "2018-01-14T00:00:00.000Z",
+      "lastContributionAt": "2018-01-14T00:00:00.000Z"
     },
     {
       "id": 11404065,
@@ -2448,8 +2448,8 @@
           "contributions": 2
         }
       ],
-      "firstContributionAt": "2017-05-20T17:44:41Z",
-      "lastContributionAt": "2017-05-20T17:52:19Z"
+      "firstContributionAt": "2017-05-14T00:00:00.000Z",
+      "lastContributionAt": "2017-05-14T00:00:00.000Z"
     },
     {
       "id": 172697,
@@ -3094,8 +3094,8 @@
           "contributions": 1
         }
       ],
-      "firstContributionAt": "2024-11-17T00:00:00.000Z",
-      "lastContributionAt": "2024-11-17T00:00:00.000Z"
+      "firstContributionAt": "2024-11-20T20:52:36Z",
+      "lastContributionAt": "2024-11-20T20:52:36Z"
     },
     {
       "id": 70949803,
@@ -7397,7 +7397,7 @@
       "stargazers_count": 5,
       "archived": false,
       "language": "TypeScript",
-      "pushed_at": "2026-12-19T12:51:40Z"
+      "pushed_at": "2026-12-27T13:14:59Z"
     },
     {
       "name": "eslint-config-verdaccio",
@@ -7548,10 +7548,10 @@
       "full_name": "verdaccio/verdaccio",
       "html_url": "https://github.com/verdaccio/verdaccio",
       "description": "A lightweight Node.js private proxy registry",
-      "stargazers_count": 18060,
+      "stargazers_count": 18063,
       "archived": false,
       "language": "TypeScript",
-      "pushed_at": "2026-12-25T12:36:39Z"
+      "pushed_at": "2026-12-28T09:28:39Z"
     },
     {
       "name": "verdaccio-audit",
@@ -7581,7 +7581,7 @@
       "full_name": "verdaccio/verdaccio-aws-s3-storage",
       "html_url": "https://github.com/verdaccio/verdaccio-aws-s3-storage",
       "description": "📦 Amazon Web Services S3 storage plugin",
-      "stargazers_count": 11,
+      "stargazers_count": 12,
       "archived": false,
       "language": "TypeScript",
       "pushed_at": "2026-11-15T16:35:02Z"
@@ -7672,7 +7672,7 @@
       "stargazers_count": 37,
       "archived": false,
       "language": "TypeScript",
-      "pushed_at": "2026-12-23T04:52:16Z"
+      "pushed_at": "2026-12-28T01:31:16Z"
     },
     {
       "name": "yarn-plugin-npm",
