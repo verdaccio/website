@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "@babel/cli": "8.0.6",
-    "@babel/core": "8.0.6",
+    "@babel/core": "8.0.7",
     "@babel/node": "8.0.6",
     "@babel/plugin-proposal-decorators": "8.0.2",
     "@babel/plugin-proposal-function-sent": "8.0.1",
