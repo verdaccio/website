@@ -64,6 +64,6 @@
     "raw-loader": "4.0.2",
     "sass": "1.105.1",
     "sass-loader": "17.0.1",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
