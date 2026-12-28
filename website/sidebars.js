@@ -51,6 +51,7 @@ module.exports = {
               items: ['provenance'],
             },
             'tarball-metadata',
+            'cached-packages',
             'web-login',
             'user-registration',
             'change-password',

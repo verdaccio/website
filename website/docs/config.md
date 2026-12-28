@@ -797,9 +797,10 @@ The flags currently available are:
 | `stage`           | **7.x**  | [staged publishing](staged-publishing.md) (`npm stage`)                                                 |
 | `tfa`             | **7.x**  | [two-factor authentication](two-factor-authentication.md)                                               |
 | `tarballMetadata` | **7.x**  | [per-version READMEs and dist stats from tarballs](tarball-metadata.md)                                 |
+| `cachedPackages`  | **7.x**  | [packages cached from uplinks in the web UI](cached-packages.md)                                        |
 | `signatures`      | **7.x**  | [registry signatures](signatures.md) and [proxied provenance](provenance.md) for `npm audit signatures` |
 
-`stage`, `tfa`, `tarballMetadata` and `signatures` are not available in **6.x**, which does not receive new features. `signatures` reads its signing key from `security.signing`, described on its page.
+`stage`, `tfa`, `tarballMetadata`, `cachedPackages` and `signatures` are not available in **6.x**, which does not receive new features. `signatures` reads its signing key from `security.signing`, described on its page.
 
 :::note `searchRemote` does nothing
 You may find a `searchRemote` flag in old configuration files and in the 6.x type

@@ -6,7 +6,7 @@ description: 'Configure the web interface: title, logo, colours, dark mode, whic
 
 ![Uplinks](https://user-images.githubusercontent.com/558752/52916111-fa4ba980-32db-11e9-8a64-f4e06eb920b3.png)
 
-Verdaccio has a web user interface to display only the private packages and can be customised to your liking.
+Verdaccio has a web user interface to display only the private packages and can be customised to your liking. On 7.x, an experimental flag also lists the [packages cached from uplinks](cached-packages.md).
 
 ```yaml
 web:
